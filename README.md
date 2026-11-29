@@ -8,6 +8,7 @@ I build Model Context Protocol (MCP) servers, exact-cent SQLite reconciliation p
 
 | Repository | Stack | Core Scope | Offline Verification |
 | :--- | :--- | :--- | :--- |
+| [`agent-flight-recorder`](https://github.com/nahianakhtar/agent-flight-recorder) | Python 3.12, MCP `2025-11-25` | Tamper-evident flight recorder with Lamport logical clocks, binary SHA-256 Merkle proofs, Wagner-Fischer trace replay, tool-poisoning audit, and Shannon-entropy OPSEC scrubbing | `mypy --strict`, `ruff`, `11` `pytest` checks + `v1.0.0` (CI green) |
 | [otlp-llm-cost-profiler-rs](https://github.com/nahianakhtar/otlp-llm-cost-profiler-rs) | Rust 2021, OpenTelemetry OTLP JSON | Exact picodollar LLM spend, `p50`/`p95`/`p99` tail latency, prompt-cache savings, and CI budget gates | `cargo test` + Python OTLP round-trip + `v0.1.1` binaries (CI green) |
 | [mcp-billing-firewall](https://github.com/nahianakhtar/mcp-billing-firewall) | Python 3.12, MCP `2025-11-25`, SQLite WAL | Zero-dependency MCP security proxy blocking prompt injection and SSRF, atomic `HTTP 402` metering, Stripe/Polar webhooks, and SHA-256 audit chains | `mypy --strict`, `ruff`, 12-thread race `pytest` + `v1.0.0` (CI green) |
 | [accounting-tax-doc-verifier](https://github.com/nahianakhtar/accounting-tax-doc-verifier) | Python 3.12, MCP `2025-11-25`, Vercel | 2026 IRS Form 1099-NEC (`$2,000` federal vs `$600` state and legal) verifier, 128-bit micro-dollar math, `24%` W-9 backup withholding, and SHA-256 Merkle proofs | `mypy --strict`, `ruff`, `pytest` + `v1.0.0` (CI green) |
