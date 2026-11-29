@@ -1,4 +1,4 @@
-# Nahian Akhtar
+# NAHIAN AKHTAR
 
 **Systems, Protocol and QA Automation Engineer** | New York, NY | [Portfolio and Interactive Studio](https://nahianakhtar.github.io/)
 
